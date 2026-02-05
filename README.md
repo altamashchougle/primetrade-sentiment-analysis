@@ -1,6 +1,6 @@
 # Trader Performance vs Market Sentiment Analysis
 
-**Primetrade.ai Data Science Intern Assignment - Round 0**
+
 
 ## 📋 Overview
 
@@ -157,15 +157,5 @@ The dashboard will open in your browser at `http://localhost:8501`
 
 See `SUMMARY.md` for detailed insights and recommendations.
 
-## 👤 Author
 
-Data Science Intern Candidate - Primetrade.ai
-
-## 📅 Submission Date
-
-[Date of submission]
-
-## 📄 License
-
-This project is part of a technical assessment for Primetrade.ai.
 
