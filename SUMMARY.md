@@ -262,10 +262,3 @@ The combination of statistical rigor, comprehensive segmentation, and predictive
 
 ---
 
-## Contact & Questions
-
-For questions about this analysis, please refer to the main notebook (`analysis.ipynb`) or contact the analysis team.
-
-**Date**: [Submission Date]  
-**Version**: 1.0
-
